@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>moebiusprogram — Senior Web3 Developer Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Joel Cañas, Senior Web3 Developer specializing in blockchain technologies, DeFi protocols, and decentralized applications." />
+
+  <!-- Google Fonts: JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+  <!-- ── Background decoration ─────────────────────────────────── -->
+  <div id="bg-grid" class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-scanline" aria-hidden="true"></div>
+
+  <!-- ── Site wrapper ──────────────────────────────────────────── -->
+  <div class="site-wrapper">
+
+    <!-- ════════════════════════════════════════════════════════════
+         NAV
+    ════════════════════════════════════════════════════════════ -->
+    <nav class="site-nav" aria-label="Main navigation">
+      <div class="container nav-inner">
+
+        <!-- Logo -->
+        <div class="nav-logo">
+          <a href="./">
+            &gt;. moebiusprogram_@portfolio:~$
+          </a>
+        </div>
+
+        <!-- Desktop links -->
+        <ul class="nav-links" role="list">
+          <li>
+            <a id="nav-about">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+              </svg>
+              About
+            </a>
+          </li>
+          <li>
+            <a id="nav-projects">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <path d="M8 21h8M12 17v4" />
+              </svg>
+              Projects
+            </a>
+          </li>
+          <li>
+            <a id="nav-experience">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="7" width="20" height="14" rx="2" />
+                <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+              </svg>
+              Experience
+            </a>
+          </li>
+          <li>
+            <a id="nav-blog">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 20h9" />
+                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+              </svg>
+              Blog
+            </a>
+          </li>
+          <li>
+            <a id="nav-contact">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 10.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 0h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 7.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 14.92z" />
+              </svg>
+              Contact
+            </a>
+          </li>
+        </ul>
+
+        <!-- Availability badge -->
+        <div class="nav-availability">
+          <span class="nav-dot" aria-hidden="true"></span>
+          <span>Available</span>
+        </div>
+
+        <!-- Hamburger (mobile) -->
+        <button id="nav-hamburger" class="nav-hamburger" aria-label="Toggle menu" aria-expanded="false"
+          aria-controls="nav-mobile">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </nav>
+
+    <!-- Mobile drawer -->
+    <div id="nav-mobile" class="nav-mobile" role="dialog" aria-label="Mobile navigation">
+      <a href="./about">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+        </svg>
+        About
+      </a>
+      <a href="./projects">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="2" y="3" width="20" height="14" rx="2" />
+          <path d="M8 21h8M12 17v4" />
+        </svg>
+        Projects
+      </a>
+      <a href="./experience">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="2" y="7" width="20" height="14" rx="2" />
+          <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+        </svg>
+        Experience
+      </a>
+      <a href="./blog">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 20h9" />
+          <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+        </svg>
+        Blog
+      </a>
+      <a href="./contact">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 10.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 0h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 7.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 14.92z" />
+        </svg>
+        Contact
+      </a>
+    </div>
+
+    <!-- ════════════════════════════════════════════════════════════
+         HERO
+    ════════════════════════════════════════════════════════════ -->
+    <section class="hero-section" id="hero" aria-labelledby="hero-heading">
+      <div class="container hero-inner">
+
+        <!-- ASCII art banner -->
+        <div class="hero-banner-wrap">
+          <pre class="art"
+            style="font-family: &quot;Courier New&quot;, monospace; font-size: 13px; line-height: 1; letter-spacing: 2.5px; color: var(--token-e5955294-5b3d-4232-adf5-7ac425cb379c, rgb(0, 255, 106)); margin: 0px; white-space: pre; text-align: center; max-width: 100%; overflow: hidden;">                               ░░░ 
+░░░░░░ ░░░░ ░░░░░░░            ░░░░   ░░  ░    ░  ░░   ░░░░ 
+    ░░░    ░░     ░           ░      ░  ░ ░░   ░ ░  ░ ░     
+    ▒▒▒    ▒▒▒▒▒▒ ▒           ▒     ▒    ▒▒▒▒  ▒▒    ▒ ▒▒▒▒ 
+    ▒▒▒    ▒▒▒▒▒▒ ▒           ▒     ▒▒▒▒▒▒▒  ▒▒▒▒▒▒▒▒▒     ▒
+▓   ▓▓▓    ▓▓     ▓           ▓     ▓    ▓▓   ▓▓▓    ▓     ▓
+ ▓▓▓▓  ▓▓▓▓ ▓▓▓▓▓▓▓▓▓▓▓▓       ▓▓▓▓ ▓    ▓▓    ▓▓    ▓ ▓▓▓▓ 
+                                                             </pre>
+          <p class="hero-banner-subtitle">Senior Web3 Developer's Portfolio</p>
+        </div>
+
+        <!-- Introduction row -->
+        <div class="hero-intro">
+
+          <!-- Text info -->
+          <div class="hero-info">
+            <h1 id="hero-heading" class="terminal-label">
+              Portfolio Information:<span class="blink-cursor" aria-hidden="true"></span>
+            </h1>
+            <div class="hero-fields">
+              <p class="hero-field">Name: Joel Adolfo Cañas</p>
+              <p class="hero-field">CEO: Moebius Integral Systems</p>
+              <p class="hero-field">Phone: +58 412 061 3435</p>
+              <p class="hero-field">Email: joeladolfo2017@gmail.com</p>
+              <p class="hero-field">Address: Calle 23 entre avenidas 4 y 5</p>
+              <p class="hero-field">Address: Edif Juan Pablo II Oficina 2-2</p>
+              <p class="hero-field">ZIP-Code: 5101</p>
+              <p class="hero-field">Based in: Mérida, Venezuela</p>
+              <p class="hero-field">Profession: Web3 Developer</p>
+              <p class="hero-field">Availability: Full Time</p>
+            </div>
+          </div>
+
+          <!-- Profile photo -->
+          <div class="hero-photo-wrap">
+            <div class="monitor">
+              <div class="screen-container" id="screen">
+                <!-- Imagen principal -->
+                <img id="main-img" src="assets/images/profile-image.jpg" alt="Joel Cañas — Senior Web3 Developer"
+                  width="200" loading="lazy" />
+                <!-- Capas ocultas para el efecto de separación RGB durante el glitch -->
+                <img class="glitch-layer glitch-layer-red" id="red-img" src="assets/images/red.jpg" alt="Rojo"
+                  loading="lazy">
+                <img class="glitch-layer glitch-layer-blue" id="blue-img" src="assets/images/blue.jpg" alt="Azul"
+                  loading="lazy">
+                <!-- Lluvia de código -->
+                <canvas id="matrix-canvas"></canvas>
+
+                <!-- Rayas de monitor viejo -->
+                <div class="scanlines"></div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════════════
+         INTRO + FEATURED PROJECT
+    ════════════════════════════════════════════════════════════ -->
+    <section class="intro-section" id="intro">
+      <div class="container">
+        <div class="intro-inner">
+
+          <!-- Left: Welcome text -->
+          <div class="intro-left">
+            <h2 class="section-title">Welcome to Joel Cañas's Developer Portfolio!</h2>
+            <p class="section-desc">
+              Explore my journey as a Senior Web3 Developer specializing in blockchain
+              technologies, DeFi protocols, and decentralized applications.
+            </p>
+          </div>
+
+          <!-- Right: Featured project card -->
+          <article class="featured-card">
+            <div class="featured-details">
+              <p class="featured-label">Featured Project:</p>
+
+              <div class="featured-header">
+                <h3 class="featured-title">Satolink ✦ One Link - One World ✦</h3>
+                <div class="tags">
+                  <span class="tag tag-green">Lightning</span>
+                  <span class="tag tag-amber">Bitcoin</span>
+                </div>
+              </div>
+
+              <p class="featured-desc">
+                Satolink is a premium, non-custodial-style web application designed for managing Bitcoin (BTC) and
+                Tether (USDT) assets
+              </p>
+
+              <!-- Action buttons -->
+              <div class="btn-row">
+                <a href="https://satolink.com" target="_blank" rel="noopener" class="btn btn-primary"
+                  id="btn-live-demo">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <polygon points="5 3 19 12 5 21 5 3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="https://github.com/moebiusprogram" target="_blank" rel="noopener" class="btn btn-secondary"
+                  id="btn-code">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                  Code
+                </a>
+              </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="project-stats">
+              <div class="stat">
+                <span class="stat-value">$2.3M</span>
+                <span class="stat-label">TVL</span>
+              </div>
+              <div class="stat">
+                <span class="stat-value">15.6%</span>
+                <span class="stat-label">APY</span>
+              </div>
+              <div class="stat">
+                <span class="stat-value">1,252</span>
+                <span class="stat-label">Users</span>
+              </div>
+              <div class="stat">
+                <span class="stat-value">0</span>
+                <span class="stat-label">Exploits</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════════════
+         BLOG
+    ════════════════════════════════════════════════════════════ -->
+    <section class="blog-section" id="blog" aria-labelledby="blog-heading">
+      <div class="container blog-inner-container">
+
+        <!-- Section header -->
+        <header class="blog-header">
+          <h2 id="blog-heading" class="blog-title">
+            Latest Blog Posts<span class="blink-cursor" aria-hidden="true"></span>
+          </h2>
+          <p class="blog-desc">
+            <code>Insights and updates on Web3, blockchain innovations, and modern web development
+            trends. Exploring decentralized technologies, coding best practices, and the future
+            of the internet through hands-on experience.</code>
+          </p>
+        </header>
+
+        <!-- Blog grid -->
+        <div class="blog-grid">
+
+          <!-- Card 1 -->
+          <article class="blog-card">
+            <div class="blog-meta">
+              <div class="tags">
+                <span class="tag tag-blue">Analysis</span>
+              </div>
+              <span class="blog-read-time">5 Minute Read</span>
+            </div>
+            <div class="blog-content">
+              <h3 class="blog-card-title">Building MEV-Resistant AMM Protocols</h3>
+              <p class="blog-excerpt">
+                Exploring techniques to protect users from sandwich attacks and front-running
+                in decentralized exchanges through commit-reveal schemes and time delays.
+              </p>
+            </div>
+            <a class="btn btn-secondary btn-sm" id="blog-btn-1">
+              Read the blog
+            </a>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="blog-card">
+            <div class="blog-meta">
+              <div class="tags">
+                <span class="tag tag-amber">Security</span>
+              </div>
+              <span class="blog-read-time">3 Minute Read</span>
+            </div>
+            <div class="blog-content">
+              <h3 class="blog-card-title">Common Smart Contract Vulnerabilities in 2025</h3>
+              <p class="blog-excerpt">
+                Updated analysis of the latest attack vectors, including flash loan exploits,
+                governance attacks, and oracle manipulation techniques with prevention strategies.
+              </p>
+            </div>
+            <a class="btn btn-secondary btn-sm" id="blog-btn-2">
+              Read the blog
+            </a>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="blog-card">
+            <div class="blog-meta">
+              <div class="tags">
+                <span class="tag tag-purple">Tutorial</span>
+              </div>
+              <span class="blog-read-time">8 Minute Read</span>
+            </div>
+            <div class="blog-content">
+              <h3 class="blog-card-title">Building Your First Cross-Chain dApp</h3>
+              <p class="blog-excerpt">
+                Step-by-step guide to creating applications that work across multiple
+                blockchains using LayerZero, Axelar, and other interoperability protocols.
+              </p>
+            </div>
+            <a class="btn btn-secondary btn-sm" id="blog-btn-3">
+              Read the blog
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════════════
+         FOOTER
+    ════════════════════════════════════════════════════════════ -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+
+        <!-- Copyright + version -->
+        <div class="footer-left">
+          <p class="footer-copy">© Joel Cañas | 2026</p>
+          <span class="footer-version">v16.04.2026</span>
+        </div>
+
+        <!-- Social links -->
+        <nav class="footer-socials" aria-label="Social links">
+          <a href="https://github.com/moebiusprogram" target="_blank" rel="noopener" class="footer-social-link"
+            aria-label="GitHub" id="social-github">
+            <!-- GitHub icon -->
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/moebiusprogram/" target="_blank" rel="noopener"
+            class="footer-social-link" aria-label="LinkedIn" id="social-linkedin">
+            <!-- LinkedIn icon -->
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+              <rect x="2" y="9" width="4" height="12" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+          <a href="https://x.com/MoebiusProgram" target="_blank" rel="noopener" class="footer-social-link"
+            aria-label="X / Twitter" id="social-x">
+            <!-- X icon -->
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </a>
+        </nav>
+
+      </div>
+    </footer>
+
+  </div><!-- /.site-wrapper -->
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    // ==========================================
+    // 1. Lógica de la Lluvia Matrix (Canvas)
+    // ==========================================
+    const canvas = document.getElementById('matrix-canvas');
+    const ctx = canvas.getContext('2d');
+    const screenContainer = document.getElementById('screen');
+
+    // Caracteres: Katakana + Alfabeto Latino + Números
+    const chars = 'アァカサタナハマヤャラワガザダバパイィキシチニヒミリヰギジヂビピウゥクスツヌフムユュルグズヅブヅエェケセテネヘメレゲゼデベペオォコソトノホモヨョロゴゾドボポヴッン0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+
+    const fontSize = 16;
+    let columns = 0;
+    let drops = [];
+
+    // Ajustar el tamaño del canvas al contenedor
+    function resizeCanvas() {
+      canvas.width = screenContainer.clientWidth;
+      canvas.height = screenContainer.clientHeight;
+      columns = canvas.width / fontSize;
+      drops = [];
+      for (let x = 0; x < columns; x++) {
+        drops[x] = 1;
+      }
+    }
+
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    function drawMatrixRain() {
+      // Fondo semi-transparente para crear el efecto de "estela"
+      ctx.fillStyle = 'rgba(0, 0, 0, 0.05)';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      // Estilo del texto
+      ctx.fillStyle = '#00ff41'; // Verde neón
+      ctx.font = fontSize + 'px monospace';
+      ctx.textAlign = 'center';
+
+      for (let i = 0; i < drops.length; i++) {
+        // Seleccionar un carácter aleatorio
+        const text = chars[Math.floor(Math.random() * chars.length)];
+
+        // Variar el brillo de algunos caracteres (cabeza de la gota más brillante)
+        if (Math.random() > 0.9) {
+          ctx.fillStyle = '#fff'; // Blanco para la punta
+        } else {
+          ctx.fillStyle = '#00ff41';
+        }
+
+        // Dibujar el carácter
+        ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+        // Reiniciar la gota aleatoriamente cuando llega al fondo
+        if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+          drops[i] = 0;
+        }
+
+        // Mover la gota hacia abajo
+        drops[i]++;
+      }
+      requestAnimationFrame(drawMatrixRain);
+    }
+
+    //drawMatrixRain(); // Iniciar animación
+
+    // ==========================================
+    // 2. Lógica del Efecto Glitch
+    // ==========================================
+    const glitchBtn = document.getElementById('glitch-btn');
+    let isGlitching = false;
+
+    function triggerGlitch(duration = 300) {
+      if (isGlitching) return;
+      isGlitching = true;
+      screenContainer.classList.add('is-glitching');
+
+      // Efecto visual en el canvas también (desfasar líneas aleatoriamente)
+      const glitchInterval = setInterval(() => {
+        const sliceY = Math.random() * canvas.height;
+        const sliceHeight = Math.random() * 50 + 10;
+        const offsetX = (Math.random() - 0.5) * 30;
+
+        // Copiar un segmento del canvas y pegarlo desplazado
+        const imageData = ctx.getImageData(0, sliceY, canvas.width, sliceHeight);
+        ctx.putImageData(imageData, offsetX, sliceY);
+      }, 50);
+
+      // Detener el glitch después de la duración indicada
+      setTimeout(() => {
+        clearInterval(glitchInterval);
+        screenContainer.classList.remove('is-glitching');
+        isGlitching = false;
+      }, duration);
+    }
+
+    // ==========================================
+    // 3. Carga de Imágenes Personalizadas
+    // ==========================================
+    const mainImg = document.getElementById('main-img');
+    const redImg = document.getElementById('red-img');
+    const blueImg = document.getElementById('blue-img');
+
+    //const mainImg = document.getElementById('main-img');
+
+    // Glitch manual con el botón
+    mainImg.addEventListener('click', () => {
+      triggerGlitch(800); // Glitch largo al presionar el botón
+    });
+
+    // Glitch automático y aleatorio cada cierto tiempo
+    setInterval(() => {
+      if (Math.random() > 0.7) { // 30% de probabilidad de que ocurra
+        const duration = Math.random() * 400 + 100; // Entre 100ms y 500ms
+        //triggerGlitch(duration);
+      }
+    }, 2500); // Evalúa cada 2.5 segundos
+
+  </script>
+</body>
+
+</html>
